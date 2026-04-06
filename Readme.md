@@ -1,11 +1,11 @@
 <h2 align="center">
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=406DF7&width=435&lines=Hi+!+%2C+I'm+Rahmatul+Rovi;Competitive+Programmer;MERN+Stack+Web+Developer" alt="Typing SVG" /></a>
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=406DF7&width=435&lines=Hi+!+%2C+I'm+Jewel Rana;Competitive+Programmer;MERN+Stack+Web+Developer" alt="Typing SVG" /></a>
  <h2/>
 <br/>
 <h4 align="center">
   - 🔭 <strong>Exploring:</strong> MERN Stack 
   - 🌱 <strong>Learning:</strong> Competitive Programmer  
-  - 🌐 <strong>Portfolio:</strong> <a href="https://rahmatul-rovi.netlify.app/" target="_blank">visit</a>  
+  - 🌐 <strong>Portfolio:</strong> <a href="" target="_blank">visit</a>  
 </h4>
 <br/>
 
@@ -43,7 +43,7 @@
 <br/>
 
 <div align="center">
-  <img width="390" src="https://awesome-github-stats.azurewebsites.net/user-stats/Rahmatul-Rovi?cardType=github&theme=react&preferLogin=true" alt="GitHub Stats" />
+  <img width="390" src="https://awesome-github-stats.azurewebsites.net/user-stats/JewelRana363?cardType=github&theme=react&preferLogin=true" alt="GitHub Stats" />
  <br/>
  <img 
     src="https://github-readme-streak-stats.herokuapp.com?user=JewelRana363&theme=radical&hide_border=true&border_radius=6" 
