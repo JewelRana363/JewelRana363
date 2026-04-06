@@ -1,6 +1,11 @@
 <h2 align="center">
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=406DF7&width=435&lines=Hi+!+%2C+I'm+Jewel Rana;Competitive+Programmer;MERN+Stack+Web+Developer" alt="Typing SVG" /></a>
- <h2/>
+  <a href="https://git.io/typing-svg">
+    <img 
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=406DF7&width=500&lines=Hi!+I'm+Jewel+Rana;Competitive+Programmer;MERN+Stack+Web+Developer" 
+      alt="Typing SVG" 
+    />
+  </a>
+</h2>
 <br/>
 <h4 align="center">
   - 🔭 <strong>Exploring:</strong> MERN Stack 
